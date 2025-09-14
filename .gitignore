@@ -1,0 +1,42 @@
+# Dependency directories
+node_modules/
+venv/
+__pycache__/
+dist/
+dist-ssr/
+
+# Log files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Editor directories and files
+.vscode/
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Sensitive files
+.env
+client/.env
+server/.env
+scraper/.env
+
+# Data and secrets
+experts_data.json
+
+
+# Misc
+*.pyc
+
+node_modules
+dist
+dist-ssr
+*.local
