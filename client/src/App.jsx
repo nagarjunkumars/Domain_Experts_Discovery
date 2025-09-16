@@ -29,6 +29,10 @@ function App() {
             <div className="relative z-10 flex flex-col min-h-screen">
               <Navbar />
               <main className="flex-grow pt-20">
+                {/* Example: Animated cursor in main heading */}
+                <h1 style={{fontSize: '2.5rem', fontWeight: 700, textAlign: 'center', marginBottom: 24}}>
+                  Domain Expert Platform <span className="cursor" />
+                </h1>
                 <Routes>
                   <Route path="/" element={<Home />} />
                   <Route path="/experts" element={<Experts />} />
