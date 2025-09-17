@@ -1,7 +1,15 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import ElectricBorder from './ElectricBorder';
 
 const ExpertCard = ({ expert }) => (
+  <ElectricBorder
+        color="#c23927ff"
+        speed={1}
+        chaos={0.5}
+        thickness={2}
+        style={{ borderRadius: 16 }}
+     className="details-card" >
   <div className="bg-white rounded shadow p-6 m-4 w-full sm:w-80 flex flex-col items-center">
     <img src={expert.avatar} alt={expert.name} className="w-24 h-24 rounded-full mb-4" />
     <h3 className="text-xl font-bold mb-1">{expert.name}</h3>
@@ -13,6 +21,7 @@ const ExpertCard = ({ expert }) => (
       View Profile
     </Link>
   </div>
+  </ElectricBorder>
 );
 
 export default ExpertCard;
